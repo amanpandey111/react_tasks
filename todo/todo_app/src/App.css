@@ -1,0 +1,6 @@
+.app_container{
+  background: hwb(0 98% 1%);
+  color: black;
+  /* width: 40%; */
+  padding: 40px;
+}
